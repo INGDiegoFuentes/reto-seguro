@@ -1,4 +1,491 @@
 {
   "schema": "reto-seguro-bank-v1",
-  "questions": []
+  "title": "Actividad radial de seguridad",
+  "organization": "SAFETY — MINA EL DESCANSO",
+  "area": "Área de Carbón",
+  "facilitator": "Jorge Imbrech",
+  "date": "2026-12-24",
+  "author": "Ing. Diego Fuentes García",
+  "questions": [
+    {
+      "id": "RS-001",
+      "category": "Cultura y metas",
+      "question": "¿Cuál es la meta de seguridad para 2027, según el memorando de cierre de año?",
+      "answer": "Reducir en 8 % el total de incidentes de seguridad y lograr cero lesiones personales. Aceptar ambas metas.",
+      "source": "Memorando 17-dic-2026, p. 2",
+      "reserve": false
+    },
+    {
+      "id": "RS-002",
+      "category": "Cultura y metas",
+      "question": "¿Qué significa la etapa de interdependencia en seguridad?",
+      "answer": "Cuidar nuestra seguridad y la de los compañeros, intervenir ante condiciones inseguras y asumir responsabilidad compartida.",
+      "source": "Memorando, p. 2",
+      "reserve": false
+    },
+    {
+      "id": "RS-003",
+      "category": "Cultura y metas",
+      "question": "¿Qué hacemos si observamos a un compañero expuesto a una condición insegura?",
+      "answer": "Intervenir de manera segura, advertirle y reportar la condición; no ignorarla.",
+      "source": "Memorando, p. 2",
+      "reserve": false
+    },
+    {
+      "id": "RS-004",
+      "category": "Cultura y metas",
+      "question": "¿En qué porcentaje disminuyó el total de incidentes a corte del 14 de diciembre de 2026?",
+      "answer": "15 %. Es el dato del memorando, no el cierre definitivo del año.",
+      "source": "Memorando, p. 1",
+      "reserve": false
+    },
+    {
+      "id": "RS-005",
+      "category": "Cultura y metas",
+      "question": "¿Cuáles son los tres proyectos más importantes (MIP) para 2027?",
+      "answer": "Seguridad, producción y control de costos.",
+      "source": "Memorando, pp. 2-3",
+      "reserve": false
+    },
+    {
+      "id": "RS-006",
+      "category": "Cultura y metas",
+      "question": "¿Cuántas toneladas de carbón se proyecta extraer en 2027?",
+      "answer": "29,6 millones de toneladas.",
+      "source": "Memorando, p. 3",
+      "reserve": false
+    },
+    {
+      "id": "RS-007",
+      "category": "Cultura y metas",
+      "question": "¿Qué debe primar ante la presión por cumplir una meta de producción y una condición insegura?",
+      "answer": "La seguridad: detener o no iniciar la tarea si no existen controles, informar y resolver antes de continuar.",
+      "source": "Memorando, pp. 2-3; SIG-5386, p. 8",
+      "reserve": false
+    },
+    {
+      "id": "RS-008",
+      "category": "Carbón · excavadora",
+      "question": "Antes de operar una excavadora de carbón, ¿qué autorización debemos tener?",
+      "answer": "Autorización del departamento de entrenamiento para ese equipo.",
+      "source": "SIG-5386 v11, p. 6",
+      "reserve": false
+    },
+    {
+      "id": "RS-009",
+      "category": "Carbón · excavadora",
+      "question": "¿Qué se hace cuando se inicia la operación de una excavadora distinta a la que se venía operando?",
+      "answer": "Realizar y documentar nuevamente la inspección preoperacional.",
+      "source": "SIG-5386 v11, p. 7",
+      "reserve": false
+    },
+    {
+      "id": "RS-010",
+      "category": "Carbón · excavadora",
+      "question": "Si la inspección revela que un ítem crítico está defectuoso, ¿qué debe hacerse?",
+      "answer": "Reportar inmediatamente al supervisor, no operar hasta intervención y autorización de mantenimiento.",
+      "source": "SIG-5386 v11, pp. 5-6",
+      "reserve": false
+    },
+    {
+      "id": "RS-011",
+      "category": "Carbón · excavadora",
+      "question": "Mencione tres elementos críticos que se deben verificar en una excavadora.",
+      "answer": "Aceptar tres: cinturón, radio, luces, escalera, retrovisores, vidrios, pito, silla o alarma de retroceso.",
+      "source": "SIG-5386 v11, p. 5",
+      "reserve": false
+    },
+    {
+      "id": "RS-012",
+      "category": "Carbón · excavadora",
+      "question": "¿Cuántos puntos de apoyo deben utilizarse al subir o bajar del equipo?",
+      "answer": "Tres puntos de apoyo.",
+      "source": "SIG-5386 v11, p. 7",
+      "reserve": false
+    },
+    {
+      "id": "RS-013",
+      "category": "Carbón · excavadora",
+      "question": "¿Qué hace el operador si presenta somnolencia, fatiga o sueño?",
+      "answer": "Reporta al supervisor o despacho; detiene el equipo en lugar seguro e indica su ubicación.",
+      "source": "SIG-5386 v11, pp. 8-9",
+      "reserve": false
+    },
+    {
+      "id": "RS-014",
+      "category": "Carbón · excavadora",
+      "question": "¿Qué debe comprobarse en el radio de comunicación antes de iniciar trabajos de carbón?",
+      "answer": "Que esté en el canal correspondiente al área de carbón.",
+      "source": "SIG-5386 v11, p. 7",
+      "reserve": false
+    },
+    {
+      "id": "RS-015",
+      "category": "Carbón · excavadora",
+      "question": "¿Qué debe verificarse alrededor del equipo antes de operar o trasladarlo?",
+      "answer": "Que no haya personas, equipos u obstáculos en la trayectoria o área de influencia.",
+      "source": "SIG-5386 v11, p. 7",
+      "reserve": false
+    },
+    {
+      "id": "RS-016",
+      "category": "Carbón · excavadora",
+      "question": "¿Qué debe hacer el operador si encuentra pisos lisos, blandos o con agua?",
+      "answer": "Evaluar, informar y aplicar controles; detener la actividad si es necesario hasta garantizar condiciones seguras.",
+      "source": "SIG-5386 v11, p. 8",
+      "reserve": false
+    },
+    {
+      "id": "RS-017",
+      "category": "Carbón · excavadora",
+      "question": "Antes de cargar carbón, ¿qué debe confirmar con el supervisor para evitar que el camión llegue al destino equivocado?",
+      "answer": "Tipo y calidad del carbón y destino exacto de descargue; registrar en despacho.",
+      "source": "SIG-5386 v11, p. 8",
+      "reserve": false
+    },
+    {
+      "id": "RS-018",
+      "category": "Carbón · excavadora",
+      "question": "Si tiene dudas sobre la ruta o el destino de un traslado de excavadora, ¿qué debe hacer?",
+      "answer": "No iniciar el traslado e informar al supervisor; verificar ruta, puntos críticos y guía asignado.",
+      "source": "SIG-5386 v11, p. 8",
+      "reserve": false
+    },
+    {
+      "id": "RS-019",
+      "category": "Carbón · excavadora",
+      "question": "Si llega un camión con material estéril en la tolva para cargar carbón, ¿a quién se informa?",
+      "answer": "Al supervisor del área, quien coordina o autoriza la limpieza de la tolva.",
+      "source": "SIG-5386 v11, p. 12",
+      "reserve": false
+    },
+    {
+      "id": "RS-020",
+      "category": "Carbón · excavadora",
+      "question": "¿Qué debe garantizarse entre la trayectoria del camión y la excavadora antes de cargar?",
+      "answer": "Que no existan personas ni otros equipos en dicha trayectoria; mantener despejada el área de trabajo.",
+      "source": "SIG-5386 v11, p. 13",
+      "reserve": false
+    },
+    {
+      "id": "RS-021",
+      "category": "Carbón · excavadora",
+      "question": "Durante el cargue, una nube de polvo impide ver el camión. ¿Qué decisión toma el operador?",
+      "answer": "Detener la maniobra hasta recuperar condiciones seguras de visibilidad.",
+      "source": "SIG-5386 v11, p. 14",
+      "reserve": false
+    },
+    {
+      "id": "RS-022",
+      "category": "Carbón · excavadora",
+      "question": "¿Cómo se debe distribuir la carga dentro de la tolva?",
+      "answer": "Centrada y homogénea; evitar exceso sobre el eje trasero y material sobre el toldo protector.",
+      "source": "SIG-5386 v11, p. 14",
+      "reserve": false
+    },
+    {
+      "id": "RS-023",
+      "category": "Carbón · excavadora",
+      "question": "Si se desprende material de una pared alta, ¿qué debe hacer el operador?",
+      "answer": "Retirar el equipo si es seguro, suspender la actividad y reportar inmediatamente al supervisor.",
+      "source": "SIG-5386 v11, pp. 12 y 14",
+      "reserve": false
+    },
+    {
+      "id": "RS-024",
+      "category": "Vías · El Descanso",
+      "question": "¿Cuál es el patrón de tránsito normal dentro de las vías de las operaciones mineras, según la guía suministrada?",
+      "answer": "Por la izquierda; respetar la señalización local y las excepciones autorizadas.",
+      "source": "Guía ED/PB, lámina 13",
+      "reserve": false
+    },
+    {
+      "id": "RS-025",
+      "category": "Vías · El Descanso",
+      "question": "¿Qué indica una señal de PARE en la intersección del comedor Valledupar con la vía al carbón?",
+      "answer": "Detención total; verificar visibilidad y solo cruzar cuando sea seguro.",
+      "source": "Guía ED/PB, lámina 29",
+      "reserve": false
+    },
+    {
+      "id": "RS-026",
+      "category": "Vías · El Descanso",
+      "question": "Según la guía, ¿qué límite máximo se señala en la vía de acceso al comedor Valledupar?",
+      "answer": "60 km/h. La señalización vigente y las condiciones de la vía prevalecen.",
+      "source": "Guía ED/PB, lámina 23",
+      "reserve": false
+    },
+    {
+      "id": "RS-027",
+      "category": "Vías · El Descanso",
+      "question": "¿Qué límite indica la guía antes y después del puente Zorro?",
+      "answer": "40 km/h, con reducción adicional según las condiciones del tránsito.",
+      "source": "Guía ED/PB, láminas 31 y 33",
+      "reserve": false
+    },
+    {
+      "id": "RS-028",
+      "category": "Vías · El Descanso",
+      "question": "Si el piso está húmedo y se aproxima a una curva, ¿cómo debe ajustar la conducción?",
+      "answer": "Disminuir la velocidad, mantener distancia segura y evitar adelantamientos en curvas.",
+      "source": "Guía ED/PB, lámina 35",
+      "reserve": false
+    },
+    {
+      "id": "RS-029",
+      "category": "Vías · El Descanso",
+      "question": "¿Qué debemos hacer ante la presencia de un tanquero realizando riego o maniobras en U?",
+      "answer": "Reducir velocidad, mantener distancia y respetar prioridad o ceder el paso según señalización; no adelantar de forma insegura.",
+      "source": "Guía ED/PB, láminas 43 y 47",
+      "reserve": false
+    },
+    {
+      "id": "RS-030",
+      "category": "Vías · El Descanso",
+      "question": "¿Qué control radial se exige cuando se requiere ingresar a Loadout 4?",
+      "answer": "Notificar el ingreso por el canal correspondiente al área.",
+      "source": "Guía ED/PB, lámina 51",
+      "reserve": false
+    },
+    {
+      "id": "RS-031",
+      "category": "Vías · El Descanso",
+      "question": "¿Qué tipo de equipos puede usar la vía de carbón del comedor Valledupar hacia Tanques Verticales según la guía?",
+      "answer": "Es una ruta exclusiva para equipos mineros; los vehículos livianos están restringidos. Verificar autorización actual.",
+      "source": "Guía ED/PB, lámina 57",
+      "reserve": false
+    },
+    {
+      "id": "RS-032",
+      "category": "Vías · El Descanso",
+      "question": "¿Qué riesgo aumenta al descender por el puente 8 después de lluvia o riego?",
+      "answer": "Derrape por vía húmeda. Ajustar velocidad y mantener distancia de seguimiento.",
+      "source": "Guía ED/PB, lámina 61",
+      "reserve": false
+    },
+    {
+      "id": "RS-033",
+      "category": "Vías · El Descanso",
+      "question": "En la intersección de la vía de carbón con acceso a Tanques Verticales y Pit 5, ¿qué señal debe respetarse especialmente?",
+      "answer": "Ceda el paso. Verificar tráfico y conducir según las condiciones.",
+      "source": "Guía ED/PB, lámina 65",
+      "reserve": false
+    },
+    {
+      "id": "RS-034",
+      "category": "Vías · El Descanso",
+      "question": "¿Qué debemos hacer si encontramos señalización temporal o restricciones que difieren de una guía de rutas?",
+      "answer": "Cumplir señalización y restricciones vigentes; consultar al área responsable antes de proseguir.",
+      "source": "Guía ED/PB, lámina 1",
+      "reserve": false
+    },
+    {
+      "id": "RS-035",
+      "category": "Apoyo y palas",
+      "question": "¿Qué debe verificar el operador del tractor 834 antes de reversar?",
+      "answer": "Mirar hacia atrás, confirmar contacto visual hacia el punto de llegada y verificar que esté despejado.",
+      "source": "SIG-5966 v09, planificación",
+      "reserve": false
+    },
+    {
+      "id": "RS-036",
+      "category": "Apoyo y palas",
+      "question": "¿Puede un equipo de apoyo pasar por debajo del radio de acción del balde de una pala?",
+      "answer": "No. Debe mantenerse fuera del radio de acción y coordinar su ingreso según el procedimiento.",
+      "source": "SIG-5966 v09, planificación",
+      "reserve": false
+    },
+    {
+      "id": "RS-053",
+      "category": "Conducción segura",
+      "question": "¿Quién debe autorizar a una persona para conducir un vehículo liviano o mediano dentro de la operación?",
+      "answer": "Drummond Ltd.; se requiere la autorización correspondiente.",
+      "source": "Reglas conducción segura v2 (ago. 2023), regla 1",
+      "reserve": false
+    },
+    {
+      "id": "RS-054",
+      "category": "Conducción segura",
+      "question": "¿Qué luces debe verificar el conductor antes de circular en un vehículo liviano o mediano?",
+      "answer": "Que funcionen las luces del vehículo, incluida la luz Buggy Whip.",
+      "source": "Reglas conducción segura v2 (ago. 2023), regla 2",
+      "reserve": false
+    },
+    {
+      "id": "RS-055",
+      "category": "Conducción segura",
+      "question": "¿En qué momento se debe usar el cinturón de seguridad dentro del vehículo?",
+      "answer": "Siempre, esté o no en movimiento; el conductor verifica también el uso de los pasajeros.",
+      "source": "Reglas conducción segura v2 (ago. 2023), regla 9",
+      "reserve": false
+    },
+    {
+      "id": "RS-056",
+      "category": "Conducción segura",
+      "question": "¿Qué regla de seguimiento establece el afiche para conducir detrás de otro vehículo o equipo?",
+      "answer": "Cuatro segundos o más, de acuerdo con las condiciones de la vía.",
+      "source": "Reglas conducción segura v2 (ago. 2023), regla 11",
+      "reserve": false
+    },
+    {
+      "id": "RS-057",
+      "category": "Conducción segura",
+      "question": "¿Dónde se debe estacionar un vehículo si existe tráfico permanente en la vía?",
+      "answer": "En áreas de parqueo autorizadas o en un lugar seguro fuera de la vía.",
+      "source": "Reglas conducción segura v2 (ago. 2023), regla 6",
+      "reserve": false
+    },
+    {
+      "id": "RS-058",
+      "category": "Conducción segura",
+      "question": "¿Se puede dejar un vehículo con el motor en marcha y sin conductor autorizado a bordo?",
+      "answer": "No. Al estacionar, apagarlo y aplicar el freno de parqueo.",
+      "source": "Reglas conducción segura v2 (ago. 2023), regla 12",
+      "reserve": false
+    },
+    {
+      "id": "RS-037",
+      "category": "Cultura y metas",
+      "question": "¿Cuántos empleados y contratistas participaron en la evaluación DSS+ de octubre de 2026?",
+      "answer": "Más de 3.700, según el memorando.",
+      "source": "Memorando, p. 1",
+      "reserve": true
+    },
+    {
+      "id": "RS-038",
+      "category": "Cultura y metas",
+      "question": "¿A cuántos incidentes con baja laboral se había llegado al 16 de diciembre de 2026?",
+      "answer": "13 LTI, frente a 8 en 2025. El dato tiene corte específico.",
+      "source": "Memorando, p. 2",
+      "reserve": true
+    },
+    {
+      "id": "RS-039",
+      "category": "Cultura y metas",
+      "question": "¿Cuál fue el incremento porcentual de los LTI informado en el memorando?",
+      "answer": "62,5 % respecto a 2025, al corte del 16 de diciembre de 2026.",
+      "source": "Memorando, p. 2",
+      "reserve": true
+    },
+    {
+      "id": "RS-040",
+      "category": "Cultura y metas",
+      "question": "¿Cuántos millones de BCM de estéril se programaron para 2027?",
+      "answer": "255,5 millones de BCM.",
+      "source": "Memorando, p. 3",
+      "reserve": true
+    },
+    {
+      "id": "RS-041",
+      "category": "Cultura y metas",
+      "question": "¿Qué busca el MIP de control de costos para 2027?",
+      "answer": "Compensar costos ajenos al control de la operación mediante eficiencia, sin sacrificar seguridad.",
+      "source": "Memorando, p. 3",
+      "reserve": true
+    },
+    {
+      "id": "RS-042",
+      "category": "Carbón · excavadora",
+      "question": "¿Qué debe hacerse si el combustible está por debajo del 35 % del rango operativo indicado?",
+      "answer": "Solicitar el servicio de combustible según el procedimiento.",
+      "source": "SIG-5386 v11, pp. 6-7",
+      "reserve": true
+    },
+    {
+      "id": "RS-043",
+      "category": "Carbón · excavadora",
+      "question": "Según el procedimiento, ¿cuál es la respuesta a una alarma de nivel 3 en la excavadora?",
+      "answer": "Realizar inmediatamente una parada segura del equipo y apagar el motor.",
+      "source": "SIG-5386 v11, p. 7",
+      "reserve": true
+    },
+    {
+      "id": "RS-044",
+      "category": "Carbón · excavadora",
+      "question": "¿Se puede retirar la tapa del radiador para comprobar el nivel de refrigerante durante la inspección?",
+      "answer": "No. Está prohibido retirar la tapa o intentar liberar presión; usar los puntos de inspección establecidos.",
+      "source": "SIG-5386 v11, p. 7",
+      "reserve": true
+    },
+    {
+      "id": "RS-045",
+      "category": "Carbón · excavadora",
+      "question": "¿Qué señal utiliza normalmente la excavadora para indicar que el camión terminó de cargar?",
+      "answer": "La pantalla de despacho; si no funciona, pito y/o radio según procedimiento y verificar efectivamente la salida.",
+      "source": "SIG-5386 v11, p. 14",
+      "reserve": true
+    },
+    {
+      "id": "RS-046",
+      "category": "Carbón · excavadora",
+      "question": "¿Qué debe revisar el operador en el calzado antes de subir al equipo?",
+      "answer": "Que la suela esté libre de sustancias o materiales que reduzcan la tracción y causen resbalones.",
+      "source": "SIG-5386 v11, p. 6",
+      "reserve": true
+    },
+    {
+      "id": "RS-047",
+      "category": "Carbón · excavadora",
+      "question": "¿Qué debe hacer el operador ante un incidente con equipos involucrados antes de moverlos?",
+      "answer": "Informar inmediatamente al supervisor y no moverlos hasta su autorización, salvo acciones requeridas por la emergencia.",
+      "source": "SIG-5386 v11, p. 6",
+      "reserve": true
+    },
+    {
+      "id": "RS-048",
+      "category": "Vías · El Descanso",
+      "question": "¿Cuál es el límite máximo consignado para el tramo de vía carbón del comedor Valledupar hacia Tanques Verticales?",
+      "answer": "60 km/h según guía; no es una velocidad objetivo y prevalecen condiciones y señales vigentes.",
+      "source": "Guía ED/PB, lámina 57",
+      "reserve": true
+    },
+    {
+      "id": "RS-049",
+      "category": "Vías · El Descanso",
+      "question": "En el cruce de las vías de Transmilenio e ingreso a carbón cercano a Isla 12, ¿qué precaución se destaca para el turno nocturno?",
+      "answer": "Extremar precauciones aun teniendo prioridad, respetar señales, mantener distancia y ajustar velocidad.",
+      "source": "Guía ED/PB, lámina 45",
+      "reserve": true
+    },
+    {
+      "id": "RS-050",
+      "category": "Vías · El Descanso",
+      "question": "Ante una posible inundación en la curva posterior al puente 8, ¿qué debe hacerse antes de direccionar tránsito?",
+      "answer": "Evaluar previamente el estado de la zona, respetar cierres y restricciones y consultar a operaciones.",
+      "source": "Guía ED/PB, lámina 63",
+      "reserve": true
+    },
+    {
+      "id": "RS-051",
+      "category": "Apoyo y palas",
+      "question": "¿Puede intervenir componentes de un equipo una persona no autorizada ni competente para mantenimiento?",
+      "answer": "No. Solo personal competente y autorizado; solicitar asistencia según el procedimiento.",
+      "source": "SIG-5966 v09 y SIG-5962 v14, planificación",
+      "reserve": true
+    },
+    {
+      "id": "RS-052",
+      "category": "Apoyo y palas",
+      "question": "Según SIG-5962, ¿qué debe hacer la pala PC8000 si una persona en tierra se encuentra a una distancia menor de 20 metros durante el cargue?",
+      "answer": "Detener la pala mientras la persona esté dentro de esa distancia, conforme al procedimiento. No extrapolar a otros equipos.",
+      "source": "SIG-5962 v14, planificación",
+      "reserve": true
+    },
+    {
+      "id": "RS-059",
+      "category": "Conducción segura",
+      "question": "¿Qué debe hacer el conductor cuando el vehículo queda varado en una vía minera?",
+      "answer": "Ubicarlo de forma segura, señalizar según procedimiento, reportar al supervisor y solicitar asistencia. No exponerse al tránsito.",
+      "source": "Reglas conducción segura v2 (ago. 2023), regla 10",
+      "reserve": true
+    },
+    {
+      "id": "RS-060",
+      "category": "Conducción segura",
+      "question": "¿Qué posición debe quedar seleccionada en un vehículo automático estacionado?",
+      "answer": "Posición P y freno de parqueo aplicado, con motor apagado.",
+      "source": "Reglas conducción segura v2 (ago. 2023), regla 12",
+      "reserve": true
+    }
+  ]
 }
